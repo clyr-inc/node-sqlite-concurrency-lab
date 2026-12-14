@@ -1,0 +1,10 @@
+{
+  "name": "node-sqlite-concurrency-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible concurrency, WAL, BEGIN IMMEDIATE, and write-saturation benchmarks for Node.js built-in node:sqlite.",
+  "scripts": {
+    "verify": "node verify.mjs"
+  }
+}
